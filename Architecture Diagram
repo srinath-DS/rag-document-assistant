@@ -1,0 +1,19 @@
+          User
+            │
+            ▼
+      FastAPI Server
+      ┌──────────────┐
+      │              │
+      ▼              ▼
+ Upload PDF      Ask Question
+      │              │
+      ▼              ▼
+ Extract Text   Retrieve Chunks
+      │              │
+      ▼              ▼
+ Chunk Text      ChromaDB
+      │              │
+      ▼              ▼
+ Embeddings      Gemini API
+      │              │
+      └──────► Response
